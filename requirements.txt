@@ -1,5 +1,4 @@
-# 錄音轉文字工具
-# 上傳音頻 → 自動轉寫 → 複製文字稿
-
-Streamlit >= 1.28
+fastapi
+uvicorn[standard]
+python-multipart
 requests
